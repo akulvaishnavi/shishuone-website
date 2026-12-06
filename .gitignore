@@ -1,0 +1,18 @@
+# Raw source archives kept locally only (not needed on live static host)
+shishuone-backup/
+shishuone_pdf.pdf
+pdf-images/
+facebook-photos/
+
+# Extraction scripts & intermediate text dumps
+extract_sources.py
+pdf_text.txt
+backup_structure.txt
+image_inventory.txt
+
+# OS / Python / Editor noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
