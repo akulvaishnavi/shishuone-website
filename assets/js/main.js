@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 2. Active Navigation Link
   const currentFile = window.location.pathname.split("/").pop() || "index.html";
-  document.querySelectorAll(".nav-links a").forEach((link) => {
+  document.querySelectorAll(".nav-links a, .nav-cta").forEach((link) => {
     const href = link.getAttribute("href");
     if (href === currentFile) {
       link.classList.add("active");
@@ -125,20 +125,13 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 6. Contact Enquiry Form & Beat-The-Tab Pledge Form
+  // 6. Contact Enquiry Form
   document.querySelectorAll("[data-interactive-form]").forEach((form) => {
     form.addEventListener("submit", (e) => {
       e.preventDefault();
       const feedback = form.parentElement.querySelector("[data-form-feedback]");
       if (feedback) {
         feedback.classList.add("show");
-      }
-      if (form.dataset.interactiveForm === "pledge") {
-        const countEl = document.getElementById("pledge-count");
-        if (countEl) {
-          const current = parseInt(countEl.textContent.replace(/,/g, ""), 10) || 2000;
-          countEl.textContent = (current + 1).toLocaleString("en-IN");
-        }
       }
       form.reset();
     });

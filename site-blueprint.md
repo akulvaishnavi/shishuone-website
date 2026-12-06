@@ -28,12 +28,11 @@ From [backup_structure.txt](file:///c:/Users/Akul/Documents/shishuone-rebuild/ba
 - **Recommended Top Menu:**
   - `Home` (`index.html`)
   - `About ShishuOne` (`about-shishuone.html`)
-  - `Why ShishuOne?` (`why-shishuone.html`)
+  - `Why ShishuOne?` (`why-shishuone.html` — now also includes **Child Care & Family Support**)
   - `Our Programs` (`programs.html`)
-  - `Beat The Tab` (`beat-the-tab.html`) — directly bridges the legacy campaign with the new brochure's **"NO SCREEN CAMPUS"** promise
   - `Gallery` (`gallery.html`)
   - `Blog` (`blog.html`)
-  - `Contact Us` (`contact.html` — plus primary header CTA: *Admissions Open / Enquire Now*)
+  - `Contact Us` (`contact.html` — single primary header CTA pill; removed legacy Beat The Tab campaign)
 - **Footer Cleanup:** Move **Privacy Policy** out of the main header navbar and into the **Site Footer** alongside quick navigation links, address, phone/WhatsApp (`9999676960`), and email (`preetivaishnavi@gmail.com`). Exclude legacy WordPress clutter (`wp-login`, `wp-json`, redundant `?p=` duplicates, date/tag archive duplicates).
 
 ---
@@ -86,7 +85,7 @@ Every section from the 8-page brochure ([pdf_text.txt](file:///c:/Users/Akul/Doc
 | **1. Why Parents Choose ShishuOne Foundation School** | PDF Page 4 + Backup `Why Shishuone?` | Purpose-built for ages **1–8 years**; specialist early childhood educators; guaranteed seamless transition to a leading K–12 school; 9 years of trusted experience; international & holistic foundation programs; child care support for modern families; premium early years education without high K–12 entry costs. |
 | **2. Preschool & Daycare vs. K–12 vs. ShishuOne Comparison Table** | PDF Page 4 | Full 9-row comparison table (**Primary Purpose, Age Focus, Teaching Approach, Infrastructure, Signature Programs, Child Care Support, Curriculum [NCF/NEP 2020 — CBSE/ICSE/IB compatible], Fee/Investment, Ideal For**) + footnote (`*Fee structures vary across schools`) + **James J. Heckman** (Nobel Laureate in Economics) quote. |
 | **3. Brain Science: The First 8 Years & Next 80+ Years** | PDF Page 3 | **90% brain development by age 8** graphic/callout, the **8 Foundation Pillars** (Confidence, Character, Communication, Love of Learning, Emotional Strength, Social Skills, Creativity, Focus & Thinking), **Next 80+ Years** outcomes (Education, Career, Relationships, Confidence, A Meaningful Life), and **0–7 Year Developmental Milestones** (`0 yr Love & Bonding` through `7 yr Confidence & Resilience`). |
-| **4. Safety, Environment, Infrastructure & Parent Partnership** | Backup `Why Shishuone?` + PDF Page 3, 5, 7, 8 | Retain and update backup sections: **Child Safety** (CCTV Surveillance, RFID access, No Screen Campus), **Parent Partnership** (*"Our partners in every step of the child's journey"*), **Warm & Loving Environment**, **Child-Friendly Infrastructure (1–8 yrs)**, and **British-Inspired / Mind Spark Curriculum**. |
+| **4. Safety, Environment, Infrastructure & Child Care Under One Roof** | Backup `Why Shishuone?` + PDF Page 3, 5, 7, 8 | Retain and update backup sections (**Child Safety**, **Parent Partnership**, **Curriculum / MindSpark / PMP**) alongside the **6 Child Care & Family Support cards ("Everything Your Child Needs Under One Roof")** moved here from Programs: **Extended Child Care (9:00 AM – 7:30 PM)**, **Fresh & Nutritious Meals**, **CCTV Surveillance**, **Child-Friendly Campus**, **After School Day Care**, and **Evening Classes**. |
 
 ---
 
@@ -98,15 +97,12 @@ Every section from the 8-page brochure ([pdf_text.txt](file:///c:/Users/Akul/Doc
 | **1. Early Learning Programs (Ages 1–8 Years)** | PDF Page 7 | Complete 7-stage program grid (`01 Playgroup` 1–2 yrs through `07 Foundation Year 2` 7–8 yrs), **NCF 2022 / NEP 2020** & CBSE/ICSE/IB compatibility note, and Age-Progression overview. |
 | **2. The Foundation Model (How We Build It)** | PDF Page 5 | Detailed 3-pillar curriculum framework: **Confidence** (Appreciation / Whaledone Theory, Shloksphere, Life Skills, Animal Yoga, Show & Tell), **Communication** (Public Speaking, Group Activities, Inquiry-based Conversation, Auditory Closure, Listening, Storytelling, Letterland, Vocabulary), and **Academics** (Reading, Literacy, Numeracy, Curiosity, Thinking, STEM, Brain Gym). |
 | **3. Signature Programs** | PDF Page 6 | Dedicated cards for **Shloksphere** (*Ancient wisdom. Modern mindfulness.* — Calm, Gratitude, Breathing, Mindfulness), **Letterland (UK)** (*Reading, Phonics, Speaking, Writing*), **Animal Yoga** (*Movement. Mind. Magic.* — Balance, Focus, Confidence, Strength), and **Life Skills** (*Serving Food, Gardening, Folding, Cleaning, Problem Solving*). |
-| **4. Extended Care & Campus Services ("Under One Roof")** | PDF Page 7 | 6 service cards: **Extended Child Care (9:00 AM – 7:30 PM)**, **Fresh & Nutritious Meals**, **CCTV Surveillance**, **Child-Friendly Infrastructure**, **After School Day Care** (homework support & structured engagement), and **Evening Classes** (skill enrichment), plus the 6 family-support checkmarks. |
+| **4. Child Care & Family Support Link** | Cross-link to `why-shishuone.html#services` | Connects parents to the Child Care & Family Support section on **Why ShishuOne?**. |
 
 ---
 
-### Page 5: Beat The Tab / No-Screen Campus (`beat-the-tab.html`)
-*Preserves existing `beat-the-tab/index.html` and `take-the-pledge/index.html`.*
-- Integrate PDF Page 8's **"NO SCREEN CAMPUS"** positioning directly with the existing **Beat The Tab** (*No Phone, No Tab, No Laptop*) facts, screen-time guidelines, and pledge form.
-
-### Page 6: Gallery — Activity Galore (`gallery.html`)
+### Page 5: Gallery — Activity Galore (`gallery.html`)
+*(Note: Legacy `Beat The Tab` campaign pages were removed entirely per client feedback; "No Screen Campus" remains highlighted as a campus badge.)*
 *Preserves existing `gallery-grid/index.html`.*
 - Retain existing activity event categories (*Christmas Party, Grand Parents Day, Daddy Day In Class, Literacy Week*) plus curated preschool classroom/outdoor learning photos from `facebook-photos/`.
 
@@ -137,7 +133,7 @@ Every section from the 8-page brochure ([pdf_text.txt](file:///c:/Users/Akul/Doc
 - **Typography:**
   - **Primary Display & Body:** `Montserrat` (weights 400, 500, 600, 700, 800)
   - **Condensed Section Labels:** `Barlow Condensed` (web counterpart to `Gotham XNarrow`)
-  - **Warm Script Accents:** `Caveat` / `Playfair Display` italic (matching editorial script accents in the PDF)
+  - **Warm Script Accents:** `Allura` calligraphy script (matching the PDF's refined `NebraskaPSMT` script headings like *"Our Promise"* and *"The ShishuOne"*)
 - **Favicon & Brand Mark:** Preserve backup `favicon.png` / `favicon-90x90.png` and craft clean **ShishuOne Foundation School** navy-and-gold circular emblem + typography lockup matching PDF Page 1.
 
 ---
@@ -159,7 +155,7 @@ Every section from the 8-page brochure ([pdf_text.txt](file:///c:/Users/Akul/Doc
 | **About ShishuOne** — Our Story *(also Home Story snapshot)* | `./pdf-images/pdf_p02_xref53_970x916.png` | `assets/images/our-story-shishuone.png` | Young student enjoying tactile sand and nature play at ShishuOne Foundation School |
 | **About ShishuOne** — Meet Our Founder (Preeti Vaishnavi) | `./pdf-images/pdf_p02_xref75_784x1412.png` | `assets/images/founder-preeti-vaishnavi.png` | Preeti Vaishnavi, Founder and Director of ShishuOne Foundation School, holding a storytelling puppet |
 | **About ShishuOne** — Parenting Instagram QR Code | `./pdf-images/pdf_p02_xref76_341x335.png` | `assets/images/qr-preeti-instagram.png` | QR code for Parenting Diaries with Preeti on Instagram |
-| **Home / Why ShishuOne?** — The First 8 Years & Blocks | `./pdf-images/pdf_p03_xref80_896x904.png` | `assets/images/first-8-years-blocks.png` | Young child stacking building blocks symbolizing strong early foundations |
+| **Home** — The First 8 Years & Blocks | Generated school photography *(replaced `pdf_p03_xref80`)* | `assets/images/first-8-years-blocks.jpg` | Cheerful young Indian child stacking colorful wooden building blocks in a sunlit classroom |
 | **Why ShishuOne?** — 90% Brain Development Infographic | `./pdf-images/pdf_p03_xref126_426x311.png` | `assets/images/brain-development-color.png` | Colorful brain development illustration highlighting 90 percent growth by age 8 |
 | **Why ShishuOne?** — Senses & Exploration Philosophy | `./facebook-photos/insect-exploration-1.png` | `assets/images/kids-insect-exploration.png` | Preschool children engaged in hands-on nature and insect exploration outdoors |
 | **Why ShishuOne?** — Heckman Early Investment Quote | `./pdf-images/pdf_p04_xref131_690x537.png` | `assets/images/heckman-early-learning.png` | Toddlers engaging with learning puzzles at ShishuOne Foundation School |
@@ -190,12 +186,12 @@ Every section from the 8-page brochure ([pdf_text.txt](file:///c:/Users/Akul/Doc
 | **Our Programs** — Stage 05: KG 2 (5–6 Years) | `./pdf-images/pdf_p07_xref369_337x449.png` | `assets/images/stage-05-kg2.png` | KG 2 children collaboratively building structures in sand play |
 | **Our Programs** — Stage 06: Foundation Year 1 (6–7 Years) | `./pdf-images/pdf_p07_xref380_324x432.png` | `assets/images/stage-06-foundation-1.png` | Foundation Year 1 learners constructing geometric STEM models |
 | **Our Programs** — Stage 07: Foundation Year 2 (7–8 Years) | `./pdf-images/pdf_p07_xref391_318x566.png` | `assets/images/stage-07-foundation-2.png` | Confident Foundation Year 2 student smiling at her desk |
-| **Our Programs** — Service: Extended Child Care (9 AM – 7:30 PM) | `./pdf-images/pdf_p07_xref247_313x418.png` | `assets/images/service-extended-care.png` | Child enjoying safe indoor slide play during extended care hours |
-| **Our Programs** — Service: Fresh & Nutritious Meals | `./pdf-images/pdf_p07_xref249_310x293.png` | `assets/images/service-nutritious-meals.png` | Balanced freshly prepared nutritious Indian meal plate for children |
-| **Our Programs** — Service: CCTV Surveillance | `./pdf-images/pdf_p07_xref251_346x337.png` | `assets/images/service-cctv-safety.png` | Campus CCTV security camera ensuring monitored learning spaces |
-| **Our Programs** — Service: Child-Friendly Infrastructure | `./pdf-images/pdf_p07_xref262_286x265.png` | `assets/images/service-infrastructure.png` | Purpose-designed child-friendly classroom with wooden furniture |
-| **Our Programs** — Service: After School Day Care | `./pdf-images/pdf_p07_xref274_332x463.png` | `assets/images/service-after-school.png` | After-school student smiling with constructive learning blocks |
-| **Our Programs** — Service: Evening Classes | `./pdf-images/pdf_p07_xref286_339x452.png` | `assets/images/service-evening-classes.png` | Children engaged in evening enrichment classes |
+| **Why ShishuOne?** — Service: Extended Child Care (9 AM – 7:30 PM) | `./pdf-images/pdf_p07_xref247_313x418.png` | `assets/images/service-extended-care.png` | Child enjoying safe indoor slide play during extended care hours |
+| **Why ShishuOne?** — Service: Fresh & Nutritious Meals | `./pdf-images/pdf_p07_xref249_310x293.png` | `assets/images/service-nutritious-meals.png` | Balanced freshly prepared nutritious Indian meal plate for children |
+| **Why ShishuOne?** — Service: CCTV Surveillance | `./pdf-images/pdf_p07_xref251_346x337.png` | `assets/images/service-cctv-safety.png` | Campus CCTV security camera ensuring monitored learning spaces |
+| **Why ShishuOne?** — Service: Child-Friendly Infrastructure | `./pdf-images/pdf_p07_xref262_286x265.png` | `assets/images/service-infrastructure.png` | Purpose-designed child-friendly classroom with wooden furniture |
+| **Why ShishuOne?** — Service: After School Day Care | `./pdf-images/pdf_p07_xref274_332x463.png` | `assets/images/service-after-school.png` | After-school student smiling with constructive learning blocks |
+| **Why ShishuOne?** — Service: Evening Classes | `./pdf-images/pdf_p07_xref286_339x452.png` | `assets/images/service-evening-classes.png` | Children engaged in evening enrichment classes |
 | **Home / Contact Us** — Admissions Open & Campus Promise Banner | `./pdf-images/pdf_p08_xref395_2094x2119.png` | `assets/images/campus-building.png` | Exterior view of ShishuOne Foundation School campus in Sector 57 Gurugram |
 | **Contact Us** — Day-at-ShishuOne QR Code | `./pdf-images/pdf_p08_xref407_275x272.png` | `assets/images/qr-day-at-shishuone.png` | Instagram QR code for @shishuone_foundation_school to explore a child's daily schedule |
 | **Gallery** — Activity Galore: Leaf & Flower Collage | `./facebook-photos/green-day-1.png` | `assets/images/gallery/fb-green-day-1.png` | Preschool boy crafting a natural leaf and flower collage |
